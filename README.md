@@ -39,6 +39,13 @@ We use **Belebele** (Meta AI, ACL 2024), a parallel multiple-choice reading-comp
 - Hugging Face: https://huggingface.co/datasets/facebook/belebele
 - GitHub: https://github.com/facebookresearch/belebele
 
-Subsets used: `eng_Latn` (English), `ben_Beng` (Bangla script), `ben_Latn` (Banglish). The notebook downloads them automatically with `datasets.load_dataset("facebook/belebele", ...)`.
+Subsets used (Belebele names each language by a code, not by name):
+
+| Script | Code | Direct link |
+|---|---|---|
+| English | `eng_Latn` | https://huggingface.co/datasets/facebook/belebele/viewer/eng_Latn/test |
+| Bangla script | `ben_Beng` | https://huggingface.co/datasets/facebook/belebele/viewer/ben_Beng/test |
+| Banglish (romanized Bangla) | `ben_Latn` | https://huggingface.co/datasets/facebook/belebele/viewer/ben_Latn/test |
+ The notebook downloads them automatically with `datasets.load_dataset("facebook/belebele", ...)`.
 
 We sampled 300 questions with seed 42 and aligned the three subsets by `(link, question_number)`. The exact IDs of the 300 questions are in `results/question_ids.json`, so the same sample can be rebuilt.
