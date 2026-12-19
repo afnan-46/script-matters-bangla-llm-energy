@@ -34,4 +34,11 @@ Open `notebook/script_matters_experiments.ipynb` in a Kaggle notebook with a T4 
 
 ## Dataset
 
-[Belebele](https://huggingface.co/datasets/facebook/belebele) (CC BY-SA 4.0): subsets `eng_Latn`, `ben_Beng`, and `ben_Latn`, 300 questions sampled with seed 42.
+We use **Belebele** (Meta AI, ACL 2024), a parallel multiple-choice reading-comprehension benchmark in 122 language variants. License: CC BY-SA 4.0.
+
+- Hugging Face: https://huggingface.co/datasets/facebook/belebele
+- GitHub: https://github.com/facebookresearch/belebele
+
+Subsets used: `eng_Latn` (English), `ben_Beng` (Bangla script), `ben_Latn` (Banglish). The notebook downloads them automatically with `datasets.load_dataset("facebook/belebele", ...)`.
+
+We sampled 300 questions with seed 42 and aligned the three subsets by `(link, question_number)`. The exact IDs of the 300 questions are in `results/question_ids.json`, so the same sample can be rebuilt.
